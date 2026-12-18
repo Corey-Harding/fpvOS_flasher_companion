@@ -4,20 +4,20 @@
   "board": "hglrc-draco",
   "board_id": 1146241871,
   "source": "https://github.com/gehee/fpvOS",
-  "source_commit": "a8bfccd52a4725d6f3e53584dfe692ca367cbeb6",
-  "build_config": "draco_defconfig + br-external/board/draco/linux-recovery.fragment (build.sh draco recovery)",
+  "source_commit": "5fc383b22cbc0718909c3661ac67ea4d8b014f3c",
+  "build_config": "draco_defconfig + board/skyzone-steadydigital/linux-recovery.fragment (build.sh draco recovery)",
   "supported_stock_firmware": [
     "V2.0.0_2007"
   ],
   "files": {
     "kernel.img": {
-      "size": 4343040,
-      "sha256": "999bdf0370c0d3bb36078d1606d1560573700624c1f77c3ec867527c7051d933",
+      "size": 4271616,
+      "sha256": "1bf903ee30467164ad56c52c887d8b59555e68d23199f9ae692a31d7409e59a6",
       "address": 608174080
     },
     "hglrc-draco.dtb": {
-      "size": 12905,
-      "sha256": "6db7e918aaa98b9e31488e386537d236a7a226332226102d0c61d267fc2c6ea8",
+      "size": 12961,
+      "sha256": "b5362d8642254b956033e567fe6459afc2fd5c7337e80afe4817e4e419ada0a1",
       "address": 570949632
     },
     "recovery-initrd.img": {

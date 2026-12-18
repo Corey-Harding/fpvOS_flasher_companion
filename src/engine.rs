@@ -46,8 +46,8 @@ const P1G_INITRD_SHA: &str = "c2e84af285799781395b46363407c2178c93ccc647a2eb0905
 const DRACO_KERNEL: &[u8] = include_bytes!("../assets/fpvos-draco-updater/browser-v1/kernel.img");
 const DRACO_DTB: &[u8] = include_bytes!("../assets/fpvos-draco-updater/browser-v1/hglrc-draco.dtb");
 const DRACO_INITRD: &[u8] = include_bytes!("../assets/fpvos-draco-updater/browser-v1/recovery-initrd.img");
-const DRACO_KERNEL_SHA: &str = "999bdf0370c0d3bb36078d1606d1560573700624c1f77c3ec867527c7051d933";
-const DRACO_DTB_SHA: &str = "6db7e918aaa98b9e31488e386537d236a7a226332226102d0c61d267fc2c6ea8";
+const DRACO_KERNEL_SHA: &str = "1bf903ee30467164ad56c52c887d8b59555e68d23199f9ae692a31d7409e59a6";
+const DRACO_DTB_SHA: &str = "b5362d8642254b956033e567fe6459afc2fd5c7337e80afe4817e4e419ada0a1";
 const DRACO_INITRD_SHA: &str = "31b24a7fe4b028a354328108f9b1a655a5635655680d970e74e15e4ec837f8c2";
 
 // What a P1's bootloader is told before `bootm` on the v2 loader, in commands
